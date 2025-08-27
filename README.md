@@ -159,7 +159,7 @@ en **underfitting**, incapaz de aprovechar relaciones más complejas.
 - `results/figures/rf_cls_tuned_confusion_matrix.png`
 - `results/figures/rf_cls_tuned_roc_curve.png`
 
-## . Conclusiones
+## 9. Conclusiones
 
 - **EDA**: el rendimiento se relaciona principalmente con horas de estudio, nota anterior y asistencia.  
 - **Regresión lineal**: poder predictivo limitado (R²=0.36), con error medio de ±7 puntos. Los modelos más complejos probados (Random Forest) no mejoraron el desempeño, lo que confirma que la relación entre predictores y nota final es esencialmente lineal.  
@@ -199,7 +199,7 @@ negativos elevados.
 
 ---
 
-## 8. Conclusión Global
+## 10. Conclusión Global
 
 En este dataset, los **modelos simples (lineales)** rinden tan bien o incluso mejor que los modelos complejos (Random Forest) en **regresión**.
 Esto sugiere que no hay relaciones no lineales significativas y que el éxito depende sobre todo de variables clásicas y directas: horas de estudio, nota anterior y asistencia.
@@ -208,7 +208,7 @@ En **clasificación**, los **Random Forest** superan a la regresión logística 
 
 ---
 
-## 9. Requisitos
+## 11. Requisitos
 
 Instalar dependencias con:
 ```bash
