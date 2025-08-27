@@ -1,0 +1,9 @@
+CV AUC mean: 0.8100 (+/- 0.0198)
+Test Accuracy: 0.6950
+Test Precision: 0.9407
+Test Recall: 0.7056
+Test F1: 0.8063
+Test AUC: 0.8114
+Confusion matrix:
+[[ 12   8]
+ [ 53 127]]

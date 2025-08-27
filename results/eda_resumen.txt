@@ -1,0 +1,67 @@
+# RESUMEN EDA
+
+## dimensiones
+
+filas: 1000, columnas: 11
+
+## tipos de datos
+
+horas_estudio_semanal        float64
+nota_anterior                float64
+tasa_asistencia              float64
+horas_sueno                  float64
+edad                           int64
+nivel_dificultad              object
+tiene_tutor                   object
+horario_estudio_preferido     object
+estilo_aprendizaje            object
+nota_final                   float64
+aprobado                       int64
+
+
+## valores nulos (proporción)
+
+horas_sueno                  0.15
+nota_anterior                0.00
+horas_estudio_semanal        0.00
+tasa_asistencia              0.00
+edad                         0.00
+nivel_dificultad             0.00
+tiene_tutor                  0.00
+horario_estudio_preferido    0.00
+estilo_aprendizaje           0.00
+nota_final                   0.00
+aprobado                     0.00
+
+
+## duplicados
+
+0
+
+## describe numéricas
+
+                        count       mean        std   min        25%        50%        75%    max
+horas_estudio_semanal  1000.0  10.072366   4.852218   1.0   6.627548  10.000000  13.372452   25.0
+nota_anterior          1000.0  69.885456  14.687697  30.0  59.882644  70.000000  80.117356  100.0
+tasa_asistencia        1000.0  73.992079  18.195948  20.0  61.510192  75.000000  88.489808  100.0
+horas_sueno             850.0   7.007670   1.444790   4.0   5.995341   7.020701   8.018834   10.0
+edad                   1000.0  23.532000   3.476933  18.0  21.000000  24.000000  27.000000   29.0
+nota_final             1000.0  71.441400   9.562078  30.0  64.775000  71.400000  77.900000  100.0
+aprobado               1000.0   0.898000   0.302800   0.0   1.000000   1.000000   1.000000    1.0
+
+
+## describe categóricas
+
+                          count unique     top freq
+nivel_dificultad           1000      3   medio  504
+tiene_tutor                1000      2      no  597
+horario_estudio_preferido  1000      4   noche  344
+estilo_aprendizaje         1000      5  visual  363
+
+
+## balance de clases (aprobado)
+
+aprobado
+1    89.8
+0    10.2
+

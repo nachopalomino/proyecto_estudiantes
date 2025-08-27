@@ -1,0 +1,8 @@
+Test Accuracy: 0.9100
+Test Precision: 0.9091
+Test Recall: 1.0000
+Test F1: 0.9524
+Test AUC: 0.7565
+Confusion matrix:
+[[  2  18]
+ [  0 180]]
